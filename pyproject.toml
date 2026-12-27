@@ -8,6 +8,7 @@ dependencies = [
     "opentelemetry-api>=1.40.0",
     "opentelemetry-sdk>=1.40.0",
     "opentelemetry-exporter-otlp>=1.40.0",
+    "opentelemetry-instrumentation-logging",
 ]
 
 [build-system]
